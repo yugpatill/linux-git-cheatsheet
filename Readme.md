@@ -6,7 +6,7 @@ cd-command → - *cd* — change directory
 pwd-command → - *pwd* — print working directory
 mkdir-command → - *mkdir* — create a directory
 rmdir-command → - *rmdir* — remove an empty directory
-
+rm-command → - *rm* — remove files; use \-r` for directories`
 
 
 
