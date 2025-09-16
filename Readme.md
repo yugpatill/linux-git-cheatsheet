@@ -14,3 +14,14 @@ mv-command → - *mv* — move or rename files/directories
 
 
 # Git Commands
+git-init-command → - *git init* — initialize a repository
+
+
+
+
+
+
+
+
+
+
