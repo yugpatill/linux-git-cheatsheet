@@ -16,6 +16,7 @@ mv-command → - *mv* — move or rename files/directories
 # Git Commands
 git-init-command → - *git init* — initialize a repository
 git-add-command → - *git add* — stage changes for commit
+git-commit-command → - *git commit -m "msg"* — save staged changes
 
 
 
