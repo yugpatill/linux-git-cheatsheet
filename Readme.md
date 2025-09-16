@@ -8,6 +8,7 @@ mkdir-command → - *mkdir* — create a directory
 rmdir-command → - *rmdir* — remove an empty directory
 rm-command → - *rm* — remove files; use \-r` for directories`
 cp-command → - *cp* — copy files/directories; use \-r` for directories`
+mv-command → - *mv* — move or rename files/directories
 
 
 
