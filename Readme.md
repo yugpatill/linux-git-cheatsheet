@@ -19,6 +19,8 @@ git-add-command → - *git add* — stage changes for commit
 git-commit-command → - *git commit -m "msg"* — save staged changes
 git-status-command → - *git status* — show working tree status
 git-branch-command → - *git branch <name>* — create/list branches
+git-checkout-command → - *git checkout <name>* — switch branches
+
 
 
 
